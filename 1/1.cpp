@@ -16,6 +16,7 @@ int main()
     cout << "Введите значение x1" << endl;
     double x1;
     cin >> x1;
+
     if (x1 < -2)
     {
         cout << pow(sin(6 * x1), 3) / (4 * x1 - pow(x1, 4));
